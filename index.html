@@ -142,6 +142,15 @@ body{
   .srv-fb__yours{ grid-column:2; padding-top:0; }
   .srv__btn{ width:100%; }
 }
+/* Компактная рамка в лонгриде: одинаковая высота обоих экранов. */
+@media (min-width:561px){
+  body{ padding:12px; }
+  .srv,.srv-fb{ padding:24px; }
+  .srv__list{ margin-bottom:16px; }
+  .srv__item label{ padding:9px 6px; }
+  .srv__title{ margin-bottom:14px; }
+  .srv__btn{ padding:13px 28px; }
+}
 @media (prefers-reduced-motion:reduce){
   *{ animation:none !important; transition:none !important; }
 }
